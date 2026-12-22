@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="800" height="180" fill="#0B1426"/>
+  <!-- Email Automation Flow Diagram -->
+  <rect x="80" y="90" width="640" height="340" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="114" y="124" width="240" height="90" rx="14" fill="#0B1426"/>
+  <text x="136" y="160" fill="#FF7847" font-family="Inter, sans-serif" font-size="12" font-weight="700">LIFECYCLE TRIGGER</text>
+  <text x="136" y="188" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="18" font-weight="700">Welcome &amp; Onboarding</text>
+  <path d="M354 169H436" stroke="#FF5A1F" stroke-width="4" stroke-dasharray="6 6"/>
+  <rect x="436" y="124" width="250" height="90" rx="14" fill="#FFF0EA" stroke="#FF5A1F" stroke-width="2"/>
+  <text x="458" y="160" fill="#E04710" font-family="Inter, sans-serif" font-size="12" font-weight="700">EMAIL REVENUE</text>
+  <text x="458" y="190" fill="#0B1426" font-family="Poppins, sans-serif" font-size="24" font-weight="800">+42% LTV Lift</text>
+  <!-- Bottom Metric Bars -->
+  <rect x="114" y="250" width="175" height="140" rx="14" fill="#F1F5F9"/>
+  <text x="134" y="286" fill="#64748B" font-family="Inter, sans-serif" font-size="13" font-weight="600">OPEN RATE</text>
+  <text x="134" y="330" fill="#0B1426" font-family="Poppins, sans-serif" font-size="34" font-weight="800">51.4%</text>
+  <text x="134" y="362" fill="#10B981" font-family="Inter, sans-serif" font-size="13" font-weight="600">Top 5% Benchmark</text>
+
+  <rect x="312" y="250" width="175" height="140" rx="14" fill="#F1F5F9"/>
+  <text x="332" y="286" fill="#64748B" font-family="Inter, sans-serif" font-size="13" font-weight="600">CLICK RATE</text>
+  <text x="332" y="330" fill="#FF5A1F" font-family="Poppins, sans-serif" font-size="34" font-weight="800">9.8%</text>
+  <text x="332" y="362" fill="#475569" font-family="Inter, sans-serif" font-size="13">Segmented Flows</text>
+
+  <rect x="510" y="250" width="176" height="140" rx="14" fill="#F1F5F9"/>
+  <text x="530" y="286" fill="#64748B" font-family="Inter, sans-serif" font-size="13" font-weight="600">FLOW SHARE</text>
+  <text x="530" y="330" fill="#0B1426" font-family="Poppins, sans-serif" font-size="34" font-weight="800">39%</text>
+  <text x="530" y="362" fill="#475569" font-family="Inter, sans-serif" font-size="13">Of Total Revenue</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0B1426"/>
+  <circle cx="640" cy="390" r="170" fill="#FF5A1F" fill-opacity="0.16"/>
+  <!-- Editorial Brand Book + Social Grid -->
+  <rect x="74" y="70" width="360" height="360" rx="22" fill="#FFFFFF"/>
+  <rect x="102" y="98" width="304" height="170" rx="14" fill="#FF5A1F"/>
+  <text x="128" y="168" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="34" font-weight="800">KINETIC</text>
+  <text x="128" y="204" fill="#FFF0EA" font-family="Inter, sans-serif" font-size="15" font-weight="500">Visual Identity &amp; Brand System</text>
+  <!-- Color Swatches -->
+  <rect x="102" y="294" width="64" height="64" rx="12" fill="#0B1426"/>
+  <rect x="182" y="294" width="64" height="64" rx="12" fill="#FF5A1F"/>
+  <rect x="262" y="294" width="64" height="64" rx="12" fill="#1B2F52"/>
+  <rect x="342" y="294" width="64" height="64" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="102" y="392" fill="#0B1426" font-family="Poppins, sans-serif" font-size="16" font-weight="700">Brand Awareness +215%</text>
+  <!-- Right Social Story Mockup -->
+  <rect x="476" y="70" width="250" height="360" rx="24" fill="#132342" stroke="#2D4773" stroke-width="2"/>
+  <circle cx="516" cy="112" r="16" fill="#FF5A1F"/>
+  <rect x="544" y="102" width="110" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="544" y="118" width="75" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="500" y="148" width="202" height="186" rx="14" fill="#1B2F52"/>
+  <circle cx="601" cy="241" r="46" stroke="#FF5A1F" stroke-width="10"/>
+  <text x="568" y="248" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="20" font-weight="700">1.8M</text>
+  <text x="500" y="366" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="15" font-weight="600">Organic Social Reach</text>
+  <text x="500" y="390" fill="#FF7847" font-family="Inter, sans-serif" font-size="13" font-weight="600">8.4% Engagement Rate</text>
+</svg>

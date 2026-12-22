@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="p6bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111F38"/>
+      <stop offset="100%" stop-color="#070E1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#p6bg)"/>
+  <circle cx="140" cy="110" r="120" fill="#FF5A1F" fill-opacity="0.16"/>
+  <!-- Editorial Content & Search Dominance -->
+  <rect x="86" y="74" width="628" height="352" rx="22" fill="#FFFFFF"/>
+  <rect x="116" y="108" width="320" height="44" rx="22" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <circle cx="144" cy="130" r="9" stroke="#FF5A1F" stroke-width="3"/>
+  <line x1="151" y1="137" x2="158" y2="144" stroke="#FF5A1F" stroke-width="3" stroke-linecap="round"/>
+  <text x="172" y="135" fill="#0B1426" font-family="Inter, sans-serif" font-size="14" font-weight="600">enterprise cloud security</text>
+
+  <!-- Search Result #1 -->
+  <rect x="116" y="176" width="356" height="104" rx="14" fill="#FFF7F4" stroke="#FF5A1F" stroke-width="2"/>
+  <text x="136" y="204" fill="#FF5A1F" font-family="Inter, sans-serif" font-size="12" font-weight="700">RANK #1 ORGANIC FEATURED</text>
+  <rect x="136" y="218" width="260" height="14" rx="6" fill="#0B1426"/>
+  <rect x="136" y="242" width="310" height="10" rx="5" fill="#64748B"/>
+  <rect x="136" y="258" width="230" height="10" rx="5" fill="#94A3B8"/>
+
+  <rect x="116" y="298" width="356" height="92" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="136" y="320" width="220" height="12" rx="6" fill="#334155"/>
+  <rect x="136" y="344" width="290" height="10" rx="5" fill="#94A3B8"/>
+
+  <!-- Right Pipeline Impact -->
+  <rect x="502" y="108" width="182" height="282" rx="18" fill="#0B1426"/>
+  <text x="524" y="152" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12" font-weight="600">PIPELINE ADDED</text>
+  <text x="524" y="198" fill="#FF7847" font-family="Poppins, sans-serif" font-size="34" font-weight="800">$4.2M</text>
+  <rect x="524" y="232" width="32" height="120" rx="8" fill="#1B2F52"/>
+  <rect x="524" y="298" width="32" height="54" rx="8" fill="#2A436E"/>
+  <rect x="576" y="232" width="32" height="120" rx="8" fill="#1B2F52"/>
+  <rect x="576" y="272" width="32" height="80" rx="8" fill="#FF7847"/>
+  <rect x="628" y="232" width="32" height="120" rx="8" fill="#1B2F52"/>
+  <rect x="628" y="238" width="32" height="114" rx="8" fill="#FF5A1F"/>
+</svg>

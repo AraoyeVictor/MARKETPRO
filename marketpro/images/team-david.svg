@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDF2F7"/>
+      <stop offset="100%" stop-color="#D8E2EE"/>
+    </linearGradient>
+    <linearGradient id="sweaterD" x1="100" y1="270" x2="300" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B2F52"/>
+      <stop offset="100%" stop-color="#0B1426"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgD)"/>
+  <circle cx="90" cy="90" r="85" fill="#0B1426" fill-opacity="0.06"/>
+  <circle cx="330" cy="330" r="95" fill="#FF5A1F" fill-opacity="0.09"/>
+  <!-- Shoulders / Navy Crewneck -->
+  <path d="M58 400C68 320 124 278 200 278C276 278 332 320 342 400H58Z" fill="url(#sweaterD)"/>
+  <!-- Collar -->
+  <path d="M164 278C178 298 222 298 236 278L224 266H176L164 278Z" fill="#FFFFFF"/>
+  <!-- Neck -->
+  <rect x="175" y="220" width="50" height="64" rx="20" fill="#E5B293"/>
+  <!-- Ears -->
+  <ellipse cx="133" cy="176" rx="11" ry="19" fill="#E5B293"/>
+  <ellipse cx="267" cy="176" rx="11" ry="19" fill="#E5B293"/>
+  <!-- Head -->
+  <rect x="137" y="92" width="126" height="154" rx="60" fill="#F0C1A3"/>
+  <!-- Hair -->
+  <path d="M135 150C134 98 164 68 202 68C244 68 268 98 265 148C252 120 226 112 194 114C164 116 146 130 135 150Z" fill="#3B2F2F"/>
+  <!-- Eyes & Brows -->
+  <circle cx="172" cy="164" r="4.8" fill="#0B1426"/>
+  <circle cx="228" cy="164" r="4.8" fill="#0B1426"/>
+  <path d="M156 146C166 141 178 142 186 147" stroke="#3B2F2F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M214 147C222 142 234 141 244 146" stroke="#3B2F2F" stroke-width="4" stroke-linecap="round"/>
+  <!-- Subtle beard & smile -->
+  <path d="M148 188C152 228 176 246 200 246C224 246 248 228 252 188C242 214 224 226 200 226C176 226 158 214 148 188Z" fill="#3B2F2F" fill-opacity="0.18"/>
+  <path d="M180 202C192 213 208 213 220 202" stroke="#8A4B38" stroke-width="4" stroke-linecap="round"/>
+</svg>

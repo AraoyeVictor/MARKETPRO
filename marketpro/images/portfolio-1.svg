@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="p1bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070E1B"/>
+      <stop offset="100%" stop-color="#172A4A"/>
+    </linearGradient>
+    <linearGradient id="p1area" x1="0" y1="200" x2="0" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FF5A1F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#p1bg)"/>
+  <circle cx="670" cy="95" r="140" fill="#FF5A1F" fill-opacity="0.14"/>
+  <!-- Browser Window -->
+  <rect x="70" y="55" width="660" height="390" rx="18" fill="#0F1C34" stroke="#2D4773" stroke-width="2"/>
+  <rect x="70" y="55" width="660" height="44" rx="18" fill="#162747"/>
+  <circle cx="102" cy="77" r="6" fill="#FF5A1F"/>
+  <circle cx="122" cy="77" r="6" fill="#FBBF24"/>
+  <circle cx="142" cy="77" r="6" fill="#34D399"/>
+  <rect x="230" y="68" width="280" height="18" rx="9" fill="#0B1426"/>
+  <!-- KPI Row -->
+  <rect x="104" y="124" width="185" height="86" rx="12" fill="#162747" stroke="#2A436E"/>
+  <text x="124" y="152" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13" font-weight="600">ORGANIC TRAFFIC</text>
+  <text x="124" y="188" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="28" font-weight="700">+310%</text>
+  <rect x="308" y="124" width="185" height="86" rx="12" fill="#162747" stroke="#2A436E"/>
+  <text x="328" y="152" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13" font-weight="600">DEMO SIGNUPS</text>
+  <text x="328" y="188" fill="#FF7847" font-family="Poppins, sans-serif" font-size="28" font-weight="700">4,820/mo</text>
+  <rect x="512" y="124" width="185" height="86" rx="12" fill="#162747" stroke="#2A436E"/>
+  <text x="532" y="152" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13" font-weight="600">TOP-3 KEYWORDS</text>
+  <text x="532" y="188" fill="#34D399" font-family="Poppins, sans-serif" font-size="28" font-weight="700">184</text>
+  <!-- Growth Chart -->
+  <rect x="104" y="232" width="593" height="182" rx="14" fill="#0B1426" stroke="#253C63"/>
+  <path d="M134 382C200 375 245 352 310 338C375 324 430 288 495 276C560 264 615 248 668 242V392H134V382Z" fill="url(#p1area)"/>
+  <path d="M134 382C200 375 245 352 310 338C375 324 430 288 495 276C560 264 615 248 668 242" stroke="#FF5A1F" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="668" cy="242" r="7" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+</svg>
